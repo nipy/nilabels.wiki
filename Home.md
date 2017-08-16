@@ -1,6 +1,6 @@
 Welcome to the LabelsManager wiki!
 
-**Work in progress code and wikipages**
+** === Work in progress === **
 
 + [Project Presentation](https://github.com/SebastianoF/LabelsManager/wiki/Project-Presentation)
 

@@ -1,6 +1,5 @@
-## Design pattern
 
-Command design pattern: 
+## Command design pattern: 
 
 Tools package stored under labels_manager.tools are designed to manipulate segmentations as numpy.arrays and are tested individually in the test folder.
 To make them work directly with nifty images, the class LabelsManager is implemented, with a facade design pattern. 

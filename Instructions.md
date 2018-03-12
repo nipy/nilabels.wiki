@@ -23,7 +23,7 @@ in a [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 `cd ../`
 
-`pip install LabelManager/dist/LabelsManager-XX.tar.gz`
+`pip install LABelsToolkit/dist/LABelsToolkit-XX.tar.gz`
 
 where XX is the chosen version.
 
@@ -35,7 +35,7 @@ where XX is the chosen version.
 
 `python setup.py develop`
 
-+ To install in development mode (option 2)
++ To install in development mode (option 2 - recommended)
 
 `pip install -e .`
 
@@ -43,15 +43,15 @@ where XX is the chosen version.
 
 `python`
 
-`from labels_manager.main import LabelsManager as LM`
+`from LABelsToolkit.main import LABelsToolkit as LT`
 
-`lm = LM('/some/folder')`
+`lt = LT('/some/folder')`
 
 To uninstall:
 
- `pip uninstall LabelsManager`
+ `pip uninstall LABelsToolkit`
  
 To delete the library in the virtualenv in case something really wrong happen and pip uninstall will not work correctly:
   
-  `sudo rm -rf /path_to_site_packages_in_virtualenv/site-packages/LabelsManager*`
+  `sudo rm -rf /path_to_site_packages_in_virtualenv/site-packages/LABelsToolkit*`
  

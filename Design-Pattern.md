@@ -12,7 +12,7 @@ For example to apply the tool `relabel` under `tools.manipulations.relabel` to t
 and save the relabelled segmentations in the `output_folder` you can:
 
 ```python
-lm = LabelsManager(input_folder, output_folder)
+lm = LABelsToolkit(input_folder, output_folder)
 
 for i in range(1, 11):
     input_file_name = 'file{}.nii.gz'.format(i)

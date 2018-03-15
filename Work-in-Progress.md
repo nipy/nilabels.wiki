@@ -5,7 +5,7 @@ for numpy arrays or for some other basic data type.
 
 `Tools` should be tested.
 
-To apply the methods in the tools directly to nifti images, given paths, they can be accessed via a facade. Facades are divided by aims, and each is called agent: an agent provides a way to access a set of tools. 
+To apply the methods in the tools directly to nifti images, given paths, they can be accessed via a facade. Facades are divided by aims, and each is called agent: an agent provides a way to access a set of tools, working directly on their paths. 
 
 `Agents` do not need to be tested.
 

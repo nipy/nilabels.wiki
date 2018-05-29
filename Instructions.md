@@ -8,9 +8,7 @@ It is based on NiftyReg, NiftySeg, ITK-snap and some python (2.7) standard libra
 + Install [ITK-snap](http://www.itksnap.org/pmwiki/pmwiki.php?n=Downloads.SNAP3)
 
 + Install python requirements in requirements.txt with
-
     `pip install -r requirements.txt`
-
 in a [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 ### To use as a package in a virtualenv.

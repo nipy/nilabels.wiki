@@ -1,15 +1,17 @@
 
 ## Command design pattern: 
 
-Tools package stored under labels_manager.tools are designed to manipulate segmentations as numpy.arrays and are tested individually in the test folder.
-To make them work directly with nifty images, the class LabelsManager is implemented, with a facade design pattern. 
-Under LABelsToolkit/main.py, the class LABelsToolkit calls the methods stored in the tools package, and it is extended in a has-a relationship with Command design pattern and class composition paradigm 
-through the "agents" classes under label_manager.agents. 
+The code is designed around the command design pattern.
+
+Each core function is designed to act on numpy arrays or nibabel instances, and it is tested on dummy examples. 
+
+The facade methods, acting on paths to the images in nifti format, access the core method and return another image 
+as output.
 
 An instances of the class LabelsManager access the nifty images through their paths, and apply to their data each of the specified tools. 
  
 For example to apply the tool `relabel` under `tools.manipulations.relabel` to the input files `file{1..10}.nii.gz` in the folder `input_folder`
-and save the relabelled segmentations in the `output_folder` you can:
+and save the relabelled segmentations in the `output_folder` you can do:
 
 ```python
 lt = LABelsToolkit(input_folder, output_folder)

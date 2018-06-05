@@ -22,3 +22,5 @@ of a 4d volume for a given 3d binary compatible segmentation.
 9) Symmetrize a segmentation according to an axis (with and without registration based on an underpinning anatomy).
 
 10) Create a simple phantom to test label fusion algorithms.
+
+11) Visualise a 3D or 4D array from an Ipython session directly with ITK-snap

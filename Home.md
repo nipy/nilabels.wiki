@@ -1,10 +1,8 @@
 Welcome to the LabelsManager wiki!
 
-** === Work in progress === **
++ [Motivations](https://github.com/SebastianoF/LABelsToolkit/wiki/Motivations)
 
-+ [Project Presentation](https://github.com/SebastianoF/LabelsManager/wiki/Project-Presentation)
-
-+ [Features](https://github.com/SebastianoF/LabelsManager/wiki/Features)
++ [What you can do with LABelsToolkit](https://github.com/SebastianoF/LabelsManager/wiki/Features)
 
 + [Installation instructions](https://github.com/SebastianoF/LabelsManager/wiki/Instructions)
 

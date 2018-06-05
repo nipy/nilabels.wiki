@@ -4,6 +4,8 @@ Welcome to the LabelsManager wiki!
 
 + [What you can do with LABelsToolkit](https://github.com/SebastianoF/LABelsToolkit/wiki/What-you-can-do-with-LABelsToolkit)
 
++ [Intended design pattern]()
+
 + [Installation instructions](https://github.com/SebastianoF/LabelsManager/wiki/Instructions)
 
 + [Examples](https://github.com/SebastianoF/LabelsManager/wiki/Examples)

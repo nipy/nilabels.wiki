@@ -2,7 +2,7 @@ Welcome to the LabelsManager wiki!
 
 + [Motivations](https://github.com/SebastianoF/LABelsToolkit/wiki/Motivations)
 
-+ [What you can do with LABelsToolkit](https://github.com/SebastianoF/LabelsManager/wiki/Features)
++ [What you can do with LABelsToolkit](https://github.com/SebastianoF/LABelsToolkit/wiki/What-you-can-do-with-LABelsToolkit)
 
 + [Installation instructions](https://github.com/SebastianoF/LabelsManager/wiki/Instructions)
 

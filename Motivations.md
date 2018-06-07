@@ -4,5 +4,5 @@ The algorithm written to manipulate it can act on the image header or on the ima
 Apply the algorithm to the image usually involves the repetitive task of loading the image with nibabel, extract
 the header or the data, apply the algorithm, create a new instance of the modified nifti image, and finally save it.
 
-LABelsToolkit is aimed at reducing this at one step, allowing to have as input and output directly the path to the input image and the output image.
+LABelsToolkit is aimed at reducing this at one step, allowing to have as input and output directly the path to the input image and the output image for a range of custom functions.
  

@@ -1,9 +1,8 @@
-
 Main features of the code are:
 
 + Check if there are missing labels and returns the number of connected components per label.
 
-+ Get the stacks of 4d images so that they are predisposed for label fusion algorithms (with niftySeg and others)
++ Get the stacks of 4d images so that they are predisposed for label fusion algorithms (using for example niftySeg for the label fusion)
     
 + Quickly manipulate the components of the header, applying rotations respect to the center of the image or the origin, change the datatype or the translational part.
     
@@ -14,9 +13,11 @@ get the probabilistic prior from a stack of segmentations.
 
 + Clean a segmentation leaving only a pre-defined number of connected components for each label and merging the extra components with the closest label.
 
-+ Compute volumes of segmentations 
++ Compute volumes per label of a segmentations 
 
-+ and distances between segmentations, such as the dice score, covariance distance, Hausdorff distance and normalised symmetric contour distance.
++ Compute distances between segmentations, such as the dice score, covariance distance, Hausdorff distance and normalised symmetric contour distance.
+
++ Get all the voxel values below a specified label of a segmentation from the underpinning anatomical image (FA, MD...)
 
 + Manipulate the shape of the volume of an image, extending a slice an new dimension, splitting the labels in a 4d image and merge it back, and cut each slice
 of a 4d volume for a given 3d binary compatible segmentation.

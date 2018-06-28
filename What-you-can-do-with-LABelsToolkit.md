@@ -25,4 +25,4 @@ of a 4d volume for a given 3d binary compatible segmentation.
 
 + Create a simple phantom to test label fusion algorithms.
 
-+ Visualise a 3D or 4D array from an Ipython session directly with ITK-snap
++ Visualise a 3D or 4D array from an Ipython session, through a dummy nifti image opened in ITK-snap

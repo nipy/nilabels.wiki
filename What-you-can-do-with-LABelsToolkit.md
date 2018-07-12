@@ -22,7 +22,7 @@ get the probabilistic prior from a stack of segmentations.
 + Manipulate the shape of the volume of an image, extending a slice an new dimension, splitting the labels in a 4d image and merge it back, and cut each slice
 of a 4d volume for a given 3d binary compatible segmentation.
 
-+ Symmetrize a segmentation according to an axis (with and without rigid registration based on an underpinning anatomy).
++ Symmetrize a segmentation respect to a plane (with and without rigid registration based on an underpinning anatomy).
 
 + Create a simple phantom to test label fusion algorithms.
 

@@ -1,6 +1,6 @@
 Main features of the code are:
 
-+ Check if there are missing labels and returns the number of connected components per label.
++ Check if there are missing labels in a segmentation and returns a report with the number of connected components per label.
 
 + Get the stacks of 4d images so that they are predisposed for label fusion algorithms (using for example niftySeg for the label fusion)
     

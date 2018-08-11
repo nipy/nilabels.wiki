@@ -1,11 +1,10 @@
-A generic algorithm written to manipulate a medical image saved in nifti format can act on the image header or on the image data (or the corresponding numpy array) where is it tested.
+A generic algorithm written to manipulate a medical image saved in nifti format usually involves these steps:
 
-Apply the algorithm to the image usually involves the repetitive tasks of:
 1) loading the image with nibabel 
 2) extract the header or the data 
 3) apply the algorithm 
 4) create a new instance of the modified nifti image 
-5) finally save it.
+5) save the modified image
 
 LABelsToolkit is aimed at reducing these steps in a single command, allowing to have as input and output directly the path to the input and output image.
 

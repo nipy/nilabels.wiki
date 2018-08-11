@@ -13,7 +13,9 @@ get the probabilistic prior from a stack of segmentations.
 
 + Clean a segmentation leaving only a pre-defined number of connected components for each label and merging the extra components with the closest label.
 
-+ Compute volumes per label of a segmentations 
++ Compute volumes per label of a segmentations.
+
++ Estimate the intra-cranial volume (icv) with a graphical model based on pairwise registration (Iglesias et al. 2017).
 
 + Compute distances between segmentations, such as the dice score, covariance distance, Hausdorff distance and normalised symmetric contour distance.
 

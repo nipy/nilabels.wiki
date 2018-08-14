@@ -1,6 +1,8 @@
 Main features of the code are:
 
-+ Check if there are missing labels in a segmentation and returns a report with the number of connected components per label.
++ Check if there are missing labels in a segmentation (.nii or .nii.gz) and returns a report with the number of connected components per label.
+
++ Given a segmentation and a label descriptor (itk-snap convention or fsl convention) it returns the corresponding RGB image (4d image with 3 layers in the fourth dimension corresponding to R G B channels).
 
 + Get the stacks of 4d images so that they are predisposed for label fusion algorithms (using for example niftySeg for the label fusion)
     

@@ -10,6 +10,6 @@ Welcome to the LabelsManager wiki!
 
 + [Examples](https://github.com/SebastianoF/LabelsManager/wiki/Examples)
 
-    - [Phantom data generation](https://github.com/SebastianoF/LabelsManager/wiki/Phantom-Data-Generation).
+    - [Phantom data generation](https://github.com/SebastianoF/LabelsManager/wiki/Phantom-Data-Generation)
 
 + [Work in progress](https://github.com/SebastianoF/LabelsManager/wiki/Work-in-Progress)

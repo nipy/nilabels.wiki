@@ -7,6 +7,8 @@ from LABelsToolkit.main import LABelsToolkit as LaB
 la = LaB()
 la.manipulate_labels.keep_one_label('my_segm.nii.gz', 'my_segm_only203.nii.gz', 203)
 ```
+#### Given the segmentation ''
+
 
 #### Get a report with the numbers of connected components of the segmentation 'my_segm.nii.gz' in the log text file 'log.txt':
 

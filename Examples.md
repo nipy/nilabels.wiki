@@ -8,7 +8,7 @@ la = LaB()
 la.manipulate_labels.keep_one_label('my_segm.nii.gz', 'my_segm_only203.nii.gz', 203)
 ```
 
-#### Get a report with the numbers of connected components of the segmentation 'my_segm.nii.gz' in the log text file 'log.txt'.
+#### Get a report with the numbers of connected components of the segmentation 'my_segm.nii.gz' in the log text file 'log.txt':
 
 ```python
 from LABelsToolkit.main import LABelsToolkit as LaB
@@ -17,7 +17,7 @@ la = LaB()
 la.check.number_connected_components_per_label('my_segm.nii.gz',
                                                where_to_save_the_log_file='log.txt')
 ```
-#### Given the segmentation 'my_segm.nii.gz' provided with a label descriptor under 'my_labels_descriptor.txt' clean it removing all the connected components of each label, that are not connected with the largest connected component.
+#### Given the segmentation 'my_segm.nii.gz' provided with a label descriptor under 'my_labels_descriptor.txt' clean it removing all the connected components of each label, that are not connected with the largest connected component:
 
 ```python
 from LABelsToolkit.main import LABelsToolkit as LaB
@@ -48,7 +48,7 @@ lt.check.number_connected_components_per_label('my_output_cleaned_segm.nii.gz',
 
 
 
-#### Given a segmentation of the left side of a symmetric anatomy, create the other half through flipping and rigid registration. 
+#### Given a segmentation of the left side of a symmetric anatomy, create the other half through flipping and rigid registration:
 
 The input anatomy is 'my_anatomy.nii.gz' and its segmentation is 'my_segm.nii.gz' labels in the centre are [1, 2, 3, 4, 5], labels in the left side are [6, 8, 10, 12, 14] and corresponding labels on the other side are [7, 9, 11, 13, 15]. Output is saved under 'my_segm_SYM.nii.gz' and intermediate files are saved in the folder 'z_tmp'
 

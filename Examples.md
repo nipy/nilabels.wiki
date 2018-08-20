@@ -7,8 +7,25 @@ from LABelsToolkit.main import LABelsToolkit as LaB
 la = LaB()
 la.manipulate_labels.keep_one_label('my_segm.nii.gz', 'my_segm_only203.nii.gz', 203)
 ```
-#### Given the segmentation ''
+#### Given the segmentation 'my_segm.nii.gz', permute labels [1,2,3,4,5] with labels [2,1,3,5,4].
 
+```python
+from LABelsToolkit.main import LABelsToolkit as LaB
+
+la = LaB()
+la.manipulate_labels.permute_labels('my_segm.nii.gz', path_to_output_segmentation='my_new_segm.nii.gz', permutation=[[1,2,3,4,5],[2,1,3,5,4]])
+```
+
+#### As in the previous example, permute also the labels descriptor text file (can be in itk-snap convention or fsl convention).
+
+```python 
+from LABelsToolkit.main import LABelsToolkit as LaB
+
+la = LaB()
+la.manipulate_labels.labels_descriptor_convention = 'itk-snap'  # can be 'itk-snap' (default) or 'fsl'.
+
+la.manipulate_labels.permute_labels('my_segm.nii.gz', path_to_output_segmentation='my_new_segm.nii.gz', permutation=[[1,2,3,4,5],[2,1,3,5,4]], path_to_input_labels_descriptor='input_label_descriptor.txt', path_to_output_labels_descriptor='label_descriptor_after_permutation.txt')
+```
 
 #### Get a report with the numbers of connected components of the segmentation 'my_segm.nii.gz' in the log text file 'log.txt':
 

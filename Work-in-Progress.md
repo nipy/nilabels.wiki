@@ -1,13 +1,10 @@
-...At this stage the code is a constant work in progress!
-
-How it should work: evey method in the `tools` is as direct as possible and works for nibabel images or
+How it should work: every method in the `tools` is as direct as possible and works for nibabel images or
 for numpy arrays or for some other basic data type.
 
-`Tools` should be tested.
+Methods under `Tools` should be tested as best as possible.
 
-To apply the methods in the tools directly to nifti images, given paths, they can be accessed via a facade. Facades are divided by aims, and each is called agent: an agent provides a way to access a set of tools, working directly on their paths. 
+To apply the methods in the tools directly to nifti images, given the paths, they can be accessed via a facade method. Facades are divided by aims, each facade is called an **agent**: an agent provides a way to access a set of tools, working directly on their paths. 
 
 `Agents` do not need to be tested.
 
-Being a work in progress, there can be methods in `tools` acting directly on paths (ending in `_path`), and
-not yet integrated in the agents, and there can be methods not yet tested.
+Nilabel is relatively young libraries. New users are encouraged to contribute raising issues, asking questions and with pull requests. Each pull request with a new feature should aim at integrate with the current nomenclatures and design pattern.

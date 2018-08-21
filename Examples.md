@@ -12,14 +12,14 @@ nil.manipulate_labels.keep_one_label('my_segm.nii.gz', 'my_segm_only203.nii.gz',
 ```python
 from nilabel.main import Nilabel as NiL
 
-la = LaB()
-la.manipulate_labels.permute_labels('my_segm.nii.gz', path_to_output_segmentation='my_new_segm.nii.gz', permutation=[[1,2,3,4,5],[2,1,3,5,4]])
+nil = NiL()
+nil.manipulate_labels.permute_labels('my_segm.nii.gz', path_to_output_segmentation='my_new_segm.nii.gz', permutation=[[1,2,3,4,5],[2,1,3,5,4]])
 ```
 
 #### As in the previous example, permute also the labels descriptor text file (can be in itk-snap convention or fsl convention).
 
 ```python 
-from nilabel.main import Nilabe as NiB
+from nilabel.main import Nilabe as NiL
 
 nil = NiL()
 nil.manipulate_labels.labels_descriptor_convention = 'itk-snap'  # can be 'itk-snap' (default) or 'fsl'.
@@ -75,12 +75,12 @@ The input anatomy is 'my_anatomy.nii.gz' and its segmentation is 'my_segm.nii.gz
 from nilabel.main import Nilabel as NiL
 
 nil = NiL()
-la.symmetrize.symmetrise_with_registration('my_anatomy.nii.gz',
-                                           'my_segm.nii.gz',
-                                           labels_sym_left=[1, 2, 3, 4, 5] + [6, 8, 10, 12, 14],
-                                           'my_segm_SYM.nii.gz',
-                                           results_folder_path=z_tmp,
-                                           list_labels_transformed=[1, 2, 3, 4, 5] + [7, 9, 11, 13, 15],
-                                           coord='z')
+nil.symmetrize.symmetrise_with_registration('my_anatomy.nii.gz',
+                                            'my_segm.nii.gz',
+                                            labels_sym_left=[1, 2, 3, 4, 5] + [6, 8, 10, 12, 14],
+                                            'my_segm_SYM.nii.gz',
+                                            results_folder_path=z_tmp,
+                                            list_labels_transformed=[1, 2, 3, 4, 5] + [7, 9, 11, 13, 15],
+                                            coord='z')
 ```
 

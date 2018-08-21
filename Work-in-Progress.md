@@ -8,3 +8,7 @@ To apply the methods in the tools directly to nifti images, given the paths, the
 `Agents` do not need to be tested.
 
 Nilabel is relatively young libraries. New users are encouraged to contribute raising issues, asking questions and with pull requests. Each pull request with a new feature should aim at integrate with the current nomenclatures and design pattern.
+
+### TODO list:
+
+Other than the TODOs inside the code, the fist next work in progress it to upgrade to Python 3, keeping the code back-compatible with python 2.7.

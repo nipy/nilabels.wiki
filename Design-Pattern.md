@@ -14,12 +14,12 @@ For example, to change the labels values from [1, 2, 3, 4, 5, 6] to [2, 3, 4, 5,
 from nilabel.main import Nilabel as NiL
 
 
-lt = NiL(<input_folder>, <output_folder>)
+nil = NiL(<input_folder>, <output_folder>)
 
 for i in range(1, 11):
     input_file_name = 'file{}.nii.gz'.format(i)
     output_file_name = 'file{}.nii.gz'.format(i)
-    lt.manipulate.relabel(input_file_name, output_file_name,
+    nil.manipulate.relabel(input_file_name, output_file_name,
                           [1, 2, 3, 4, 5, 6], [2, 3, 4, 5, 6, 7])
 ```
 

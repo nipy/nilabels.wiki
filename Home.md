@@ -1,4 +1,4 @@
-Welcome to the LabelsManager wiki!
+Welcome to the nilabel wiki!
 
 + [Motivations](https://github.com/SebastianoF/LABelsToolkit/wiki/Motivations)
 

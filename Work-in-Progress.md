@@ -11,4 +11,7 @@ Nilabel is relatively young libraries. New users are encouraged to contribute ra
 
 ### TODO list:
 
-Other than the TODOs inside the code, the fist next work in progress it to upgrade to Python 3, keeping the code back-compatible with python 2.7.
++ TODOs inside the code, 
++ upgrade to Python 3, keeping the code back-compatible with python 2.7.
++ add Travis CI for continuous integration
++ submit to Journal of Open Source software for peer-reviewing.

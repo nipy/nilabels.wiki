@@ -1,6 +1,6 @@
 A generic algorithm written to manipulate a medical image saved in nifti format usually involves these steps:
 
-1) loading the image with nibabel 
+1) loading the image with NiLabels 
 2) extract the header or the data 
 3) apply the algorithm 
 4) create a new instance of the modified nifti image 

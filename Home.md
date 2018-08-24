@@ -2,7 +2,7 @@ Welcome to the nilabel wiki!
 
 + [Motivations](https://github.com/SebastianoF/nilabel/wiki/Motivations)
 
-+ [What you can do with nilabels](https://github.com/SebastianoF/nilabel/wiki/What-you-can-do-with-nilabel)
++ [What you can do with nilabels](https://github.com/SebastianoF/nilabel/wiki/What-you-can-do-with-nilabels)
 
 + [Design pattern](https://github.com/SebastianoF/nilabel/wiki/Design-Pattern)
 

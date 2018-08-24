@@ -15,13 +15,13 @@ in a [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 1) activate the virtualenvironment and go in the root folder of the repository.
 
-+ To install as a library (option 1):
++ To install NiLabels as a library (option 1):
 
 `python setup.py sdist`
 
 `cd ../`
 
-`pip install LABelsToolkit/dist/LABelsToolkit-XX.tar.gz`
+`pip install nilabels/dist/nilabels-XX.tar.gz`
 
 where XX is the chosen version.
 
@@ -41,7 +41,7 @@ where XX is the chosen version.
 
 `python`
 
-`from LABelsToolkit.main import LABelsToolkit as LT`
+`from nilabels.main import NiLabels as NiS`
 
 `lt = LT('/some/folder')`
 

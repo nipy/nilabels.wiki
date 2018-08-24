@@ -51,5 +51,5 @@ To uninstall:
  
 To delete the library in the virtualenv in case something really wrong happen and pip uninstall will not work correctly:
   
-  `sudo rm -rf /path_to_site_packages_in_virtualenv/site-packages/LABelsToolkit*`
+  `sudo rm -rf /path_to_site_packages_in_virtualenv/site-packages/nilabels*`
  

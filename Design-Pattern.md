@@ -1,5 +1,5 @@
 
-The code is designed around the command design pattern.
+The code is designed around the facade design pattern.
 
 Each core function is designed to act on numpy arrays or nibabel instances, and it is tested on dummy examples. 
 

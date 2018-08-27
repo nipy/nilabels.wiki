@@ -47,7 +47,7 @@ where XX is the chosen version.
 
 To uninstall:
 
- `pip uninstall LABelsToolkit`
+ `pip uninstall nilabels`
  
 To delete the library in the virtualenv in case something really wrong happen and pip uninstall will not work correctly:
   

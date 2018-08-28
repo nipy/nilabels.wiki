@@ -17,14 +17,11 @@ get the probabilistic prior from a stack of segmentations.
 
 + Compute volumes per label of a segmentations.
 
-+ Estimate the intra-cranial volume (icv) with a graphical model based on pairwise registration (Iglesias et al. 2017).
-
 + Compute distances between segmentations, such as the dice score, covariance distance, Hausdorff distance and normalised symmetric contour distance.
 
 + Get all the voxel values below a specified label of a segmentation from the underpinning anatomical image (FA, MD...)
 
-+ Manipulate the shape of the volume of an image, extending a slice an new dimension, splitting the labels in a 4d image and merge it back, and cut each slice
-of a 4d volume for a given 3d binary compatible segmentation.
++ Manipulate the shape of the volume of an image, extending a slice an new dimension, splitting the labels in a 4d image and merge it back, and cut each slice of a 4d volume for a given 3d binary compatible segmentation.
 
 + Symmetrize a segmentation respect to a plane (with and without rigid registration based on an underpinning anatomy).
 

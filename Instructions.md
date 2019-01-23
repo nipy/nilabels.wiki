@@ -1,49 +1,22 @@
 
-The tools and manager in the code can be installed as a python package on a virtualenv 
-(strongly recommended as it is recommended to avoid installing this package on system python interpreter).
-It is based on NiftyReg, NiftySeg, ITK-snap and some python (2.7) standard libraries
-
-+ Install [NiftySeg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftySeg_install)
-+ Install [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg_install)
-+ Install [ITK-snap](http://www.itksnap.org/pmwiki/pmwiki.php?n=Downloads.SNAP3)
++ Install NiLabels: the current version is not (yet) pip installable. It can be installed in development mode.
+To proceed, initialise a virtual environment and execute the following instructions:
+```
+cd <folder where to clone the code>
+git clone https://github.com/SebastianoF/nilabels.git
+cd nilabels
+pip install -e .
+```
+In development mode every change made to your local code will be directly affecting the installed library
+without reinstalling.
 
 + Install python requirements in requirements.txt with
     `pip install -r requirements.txt`
 in a [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
-### To use as a package in a virtualenv.
-
-1) activate the virtualenvironment and go in the root folder of the repository.
-
-+ To install NiLabels as a library (option 1):
-
-`python setup.py sdist`
-
-`cd ../`
-
-`pip install nilabels/dist/nilabels-XX.tar.gz`
-
-where XX is the chosen version.
-
-+ To install as a library (option 2):
-
-`python setup.py install`
-
-+ To install in [development mode](http://setuptools.readthedocs.io/en/latest/setuptools.html#development-mode) (option 1) 
-
-`python setup.py develop`
-
-+ To install in development mode (option 2 - recommended)
-
-`pip install -e .`
-
-+ To verify that it works:
-
-`python`
-
-`from nilabels.main import NiLabels as NiS`
-
-`lt = LT('/some/folder')`
++ For advanced method `symmetrise_wit_registration`, extra examples and quick arrays visualisation with ITK-snap you can
+    + Install [NiftyReg](https://github.com/KCL-BMEIS/niftyreg)
+    + Install [ITK-snap](http://www.itksnap.org/pmwiki/pmwiki.php?n=Downloads.SNAP3)
 
 To uninstall:
 

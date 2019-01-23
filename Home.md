@@ -12,4 +12,6 @@ Welcome to the nilabel wiki!
 
     - [Phantom data generation](https://github.com/SebastianoF/nilabel/wiki/Phantom-Data-Generation)
 
++ [Testing](https://github.com/SebastianoF/nilabels/wiki/Testing)
+
 + [Work in progress](https://github.com/SebastianoF/nilabel/wiki/Work-in-Progress)

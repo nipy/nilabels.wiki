@@ -8,7 +8,7 @@ pip install coverage-badge
 followed by:
 ```bash
 pytest --cov --cov-report html
-coverage html
+coverage html  # optional to create the coverage report
 open htmlcov/index.html  # optional to open the coverage report
 coverage-badge -f -o coverage.svg  # optional to update the coverage badge
 ```

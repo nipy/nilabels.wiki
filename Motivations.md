@@ -8,5 +8,5 @@ A generic algorithm written to manipulate a medical image saved in nifti format 
 
 NiLabels is aimed at reducing these steps in a single command, allowing to have as input and output directly the path to the input and output image.
 
-+ The underpinning algorithm is written (and sometimes tested) for arrays-data structure.
-+ The facade access the underpinning algorithm providing directly the path to the input image.
++ The underpinning algorithm is written (and sometimes tested) for numpy arrays.
++ The facade accesses the underpinning algorithm providing directly the path to the input image.

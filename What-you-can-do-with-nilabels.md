@@ -12,7 +12,7 @@ Main features of the code are:
 
 + Relabel a segmentation given the list of old and the corresponding new labels.
 
-+ Permute labels according to a given permutation.
++ Permute labels according to a given permutation (permutations and other manipulations can be extended to the labels descriptor text file in fsl and ITK-Snap convention).
 
 + Keep only one label and assign all the others the same value.
 

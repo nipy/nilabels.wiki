@@ -4,7 +4,7 @@ Main features of the code are:
 
 + Given a segmentation and a label descriptor (itk-snap convention or fsl convention) it returns the corresponding RGB image (4d image with 3 layers in the fourth dimension corresponding to R G B channels).
 
-+ Get the stacks of 4d images so that they are predisposed for label fusion algorithms (using for example niftySeg for the label fusion)
++ Get the stacks of 4d images so that they are predisposed for label fusion algorithms (using for example niftySeg for the label fusion).
     
 + Quickly manipulate the components of the header, applying rotations respect to the center of the image or the origin, change the datatype or the translational part.
     

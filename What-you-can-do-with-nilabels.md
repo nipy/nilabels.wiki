@@ -10,11 +10,11 @@ Main features of the code are:
     
 + Normalise the intensities of an image given the values below a list of labels of a segmentation, getting the contour of a segmentation, and produce graftings between segmentations.
 
-+ Relabel a segmentation given the list of old and the corresponding new labels 
++ Relabel a segmentation given the list of old and the corresponding new labels.
 
-+ Permute labels according to a given permutation
++ Permute labels according to a given permutation.
 
-+ Keep only one label and assign all the others the same value
++ Keep only one label and assign all the others the same value.
 
 + get the probabilistic prior from a stack of segmentations.
 
@@ -32,4 +32,4 @@ Main features of the code are:
 
 + Create a simple phantom to test label fusion algorithms.
 
-+ Visualise a 3D or 4D array from an Ipython session, through a dummy nifti image opened in ITK-snap
++ Visualise a 3D or 4D array from an Ipython session, through a dummy nifti image opened in ITK-snap.

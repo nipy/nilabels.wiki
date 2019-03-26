@@ -32,7 +32,7 @@ Main features of the code are:
 
 + Manipulate the shape of the volume of an image, extending a slice an new dimension, splitting the labels in a 4d image and merge it back, and cut each slice of a 4d volume for a given 3d binary compatible segmentation.
 
-+ Symmetrize a segmentation respect to a plane (with and without rigid registration based on an underpinning anatomy).
++ Symmetrize a segmentation respect to a plane (and also with rigid registration based on an underpinning anatomy - this functionality required NiftyReg to be installed).
 
 + Create a simple phantom to test label fusion algorithms.
 

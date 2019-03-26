@@ -20,7 +20,7 @@ Main features of the code are:
 
 + Keep only one label and assign all the others the same value.
 
-+ get the probabilistic prior from a stack of segmentations.
++ Merge a stack of segmentations to get a probabilistic prior for each label.
 
 + Clean a segmentation leaving only a pre-defined number of connected components for each label and merging the extra components with the closest label.
 

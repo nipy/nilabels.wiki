@@ -8,7 +8,11 @@ Main features of the code are:
     
 + Quickly manipulate the components of the header, applying rotations respect to the center of the image or the origin, change the datatype or the translational part.
     
-+ Normalise the intensities of an image given the values below a list of labels of a segmentation, getting the contour of a segmentation, and produce graftings between segmentations.
++ Normalise the intensities of an image given the values below a list of labels of a segmentation, 
+
++ Get the contour of a segmentation, and of each label of a segmentation with no overlaps 
+
++ Easily produce graftings between segmentations (impose a patch label on a segmentation from another one).
 
 + Relabel a segmentation given the list of old and the corresponding new labels.
 

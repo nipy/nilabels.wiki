@@ -10,3 +10,5 @@ NiLabels is aimed at reducing these steps in a single command, allowing to have 
 
 + The underpinning algorithm is written (and sometimes tested) for numpy arrays.
 + The facade accesses the underpinning algorithm providing directly the path to the input image.
+
+Nilabels had begun within the GIFT-surg research project, by the collaboration with Tom Vercauteren, Johannes van der Merwe, Jan Deprest and Sebastiano Ferraris.

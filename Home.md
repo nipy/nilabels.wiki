@@ -1,4 +1,4 @@
-Welcome to the nilabel wiki!
+Welcome to the nilabels wiki!
 
 + [Motivations](https://github.com/SebastianoF/nilabel/wiki/Motivations)
 

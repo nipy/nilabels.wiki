@@ -5,7 +5,7 @@
 To proceed, initialise a virtual environment and execute the following instructions:
 ```
 cd <folder where to clone the code>
-git clone https://github.com/SebastianoF/nilabels.git
+git clone https://github.com/nipy/nilabels.git
 cd nilabels
 pip install -r requirements.txt
 pip install -e .

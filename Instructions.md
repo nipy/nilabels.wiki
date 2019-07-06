@@ -28,7 +28,7 @@ To delete the library in the virtualenv in case something really wrong happen an
 #### For developers: how to create a new release and update the pypi library
 
 When the master branch passes the tests and it is ready to become the next release:
-+ Update the version number both in `setup.py` and in `definitions.py` (with the next release number <vX.Y.Z>).
++ Update the version number both in `setup.py` and in `definitions.py` (with the next release number <v1.2.3>).
 + Commit the version number upgrade with `git commit -am "pre release version <v1.2.3>"` 
 + Create the tag with `git tag -a <v1.2.3> -m "<message with major changes>"`
 + `git push origin master`

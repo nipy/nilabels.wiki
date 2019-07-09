@@ -30,7 +30,7 @@ Main features of the code are:
 
 + Get all the voxel values below a specified label of a segmentation from the underpinning anatomical image (FA, MD...)
 
-+ Manipulate the shape of the volume of an image, extending a slice an new dimension, splitting the labels in a 4d image and merge it back, and cut each slice of a 4d volume for a given 3d binary compatible segmentation.
++ Manipulate the shape of the volume of an image, extending a slice to a new dimension, splitting the labels in a 4d image and merge it back. Finally mask and cut each slice of a 4d volume for a given 3d binary compatible segmentation.
 
 + Symmetrize a segmentation respect to a plane (and also with rigid registration based on an underpinning anatomy - this functionality required NiftyReg to be installed).
 

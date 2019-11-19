@@ -11,15 +11,15 @@ An instance of the class nilabels.App accesses a nifty image through its path, a
 For example, to change the labels values from [1, 2, 3, 4, 5, 6] to [2, 3, 4, 5, 6, 7] for a list of 10 segmentations `file{1..10}.nii.gz`, you can apply the tool `relabel` under `App.manipulate.relabel` as:
 
 ```python
-import nilabels as nis
+import nilabels as nil
 
 
-nis_app = nis.App(<input_folder>, <output_folder>)
+nil_app = nil.App(<input_folder>, <output_folder>)
 
 for i in range(1, 11):
     input_file_name = 'file{}.nii.gz'.format(i)
     output_file_name = 'file{}.nii.gz'.format(i)
-    nis_app.manipulate.relabel(input_file_name, output_file_name,
+    nil_app.manipulate.relabel(input_file_name, output_file_name,
                                [1, 2, 3, 4, 5, 6], [2, 3, 4, 5, 6, 7])
 ```
 
